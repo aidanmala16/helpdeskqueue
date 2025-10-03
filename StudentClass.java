@@ -11,15 +11,15 @@ public class StudentClass{
         work = w;
     }
     public int getTime(){
-        return time;
+        return this.time;
     }
     public int getName(){
-        return name;
+        return this.name;
     }
     public int getCourse(){
-        return course;
+        return this.course;
     }
     public int getWork(){
-        return work;
+        return this.work;
     }
 }
