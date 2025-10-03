@@ -3,6 +3,7 @@ public class StudentClass{
     private String name;
     private int course;
     private int work;
+    
     public StudentClass(int t,String n,int c,int w){
         time = t;
         name = n;
